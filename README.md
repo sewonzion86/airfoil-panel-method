@@ -4,6 +4,8 @@
 
 How much lift does a wing section make, and what happens when it gets very thick? This program calculates the flow around any NACA four-digit section from its shape alone. As an extreme case I used NACA 1098, a section that is 98% as thick as it is long.
 
+**[Bend a wing in the browser and watch the pressure change](https://sewonzion86.github.io/#airfoil)**
+
 ![Flow around a normal and a very thick section](images/flow.png)
 
 ## A normal section and a teardrop
